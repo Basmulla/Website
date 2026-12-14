@@ -22,7 +22,9 @@ body { background: var(--bg); color: var(--ink); font: 400 1.25rem/1.65 var(--bo
 #bar { position: fixed; top: 0; left: 0; height: 4px; width: 100%; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); z-index: 60; }
 .app header { position: fixed; top: 4px; left: 0; right: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .app nav { display: flex; align-items: center; gap: 6px; height: 60px; }
-.brand { font: 800 1.2rem var(--display); text-decoration: none; margin-right: auto; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font: 800 1.3rem var(--display); text-decoration: none; margin-right: auto; }
+.mark { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font: 800 .95rem var(--display); letter-spacing: -.02em; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .app nav a.l { padding: 8px 12px; border-radius: 999px; text-decoration: none; color: var(--muted); font-weight: 500; font-size: 1.05rem; transition: background .2s, color .2s; }
 .app nav a.l:hover { color: var(--ink); }
 .app nav a.l.on { background: var(--ink); color: var(--bg); }

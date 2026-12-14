@@ -286,7 +286,7 @@ function App() {
       <header>
         <div className="wrap">
           <nav>
-            <a className="brand" href="#home">{NAME.split(" ")[0]}</a>
+            <a className="brand" href="#home"><span className="mark" aria-hidden="true">BA</span>{NAME.split(" ")[0]}</a>
             {SECTIONS.map(([id, label]) => (
               <a key={id} href={"#" + id} className={"l" + (active === id ? " on" : "")}>{label}</a>
             ))}
@@ -302,7 +302,7 @@ function App() {
 
       <div id="dots" aria-hidden="true">
         {SECTIONS.map(([id]) => (
-          <a key={id} href={"#" + id} tabIndex="-1" className={active === id ? "on" : ""} />
+          <a key={id} href={"#" + id} tabIndex="-1" className={active === id ? "on" : ""}><span className="sr-only">{id}</span></a>
         ))}
       </div>
 
