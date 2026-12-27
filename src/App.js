@@ -36,7 +36,10 @@ const EXPERIENCE = [
     short: "ECCC",
     when: "Sep 2026 – Present",
     points: [
-      "Working within Digital Regulatory Services, contributing to technology solutions in a professional environment.",
+      "Developed and maintained full-stack features across the SWIM and NPRI applications using Vue.js, TypeScript, C#, ASP.NET Core and Entity Framework Core.",
+      "Improved REST API integrations by optimizing data retrieval, handling backend errors and keeping communication between frontend and backend services consistent.",
+      "Investigated NPRI report submission, archiving and bulk upload issues by tracing application logic across services, repositories and SQL Server databases.",
+      "Analyzed database inconsistencies with SQL queries and validated application changes through debugging, code reviews and automated testing.",
     ],
   },
   {
